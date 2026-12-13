@@ -1,0 +1,17 @@
+@"
+
+.env
+**/.env
+.venv/
+__pycache__/
+.pytest_cache/
+code/.cache/
+agent-trace/
+agent-trace.zip
+chat_transcript.zip
+code.zip
+output.csv
+log.txt
+code/tests/*.csv
+code/tests/*.jsonl
+"@ | Add-Content .gitignore

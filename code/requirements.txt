@@ -1,0 +1,8 @@
+langgraph
+groq
+pandas
+pydantic
+opencv-python-headless
+pillow
+python-dotenv
+pytest
